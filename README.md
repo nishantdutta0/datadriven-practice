@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 |---|---|---|---|
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-10-29 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Easy | 2026-10-28 |
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Hard | 2026-10-27 |
+| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-10-26 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Medium | 2026-10-25 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Easy | 2026-10-23 |
