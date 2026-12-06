@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-10-05 |
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-10-05 |
-| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-10-04 |
+| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-04 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-10-03 |
 | [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-10-03 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-10-02 |
