@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-09 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
-| [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-07 |
+| [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-05 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-05 |
