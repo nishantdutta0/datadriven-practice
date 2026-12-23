@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
-| [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
+| [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-11 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
