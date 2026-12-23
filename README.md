@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
-| [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
+| [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
