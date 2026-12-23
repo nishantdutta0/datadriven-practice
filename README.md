@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-18 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
