@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-10-16 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
-| [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
+| [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-11 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
