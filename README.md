@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nishant_dutta), committed 
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-05 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-04 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-10-03 |
-| [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-10-03 |
+| [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-10-03 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-10-02 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-02 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-02 |
